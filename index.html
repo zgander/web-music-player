@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Music Player</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+    <!-- Right player panel -->
+    <section class="player-panel">
+      <header class="player-header">
+        <span class="player-title">Music Player</span>
+      </header>
+
+      <div class="player-body">
+        <!-- Centered, enlarged image -->
+        <div class="cover-wrapper">
+          <img
+            class="cover-image"
+            src="assets/image.png"
+            alt="Album cover"
+          />
+        </div>
+
+        <!-- Controls area -->
+        <div class="controls">
+          <div class="time-row">
+            <span class="time">1:08</span>
+            <input
+              type="range"
+              min="0"
+              max="100"
+              value="40"
+              class="slider"
+            />
+            <span class="time">3:42</span>
+          </div>
+
+          <div class="buttons-row">
+            <button class="icon-button small">
+              &#10094;
+            </button>
+            <button class="icon-button large">
+              &#9658;
+            </button>
+            <button class="icon-button small">
+              &#10095;
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
